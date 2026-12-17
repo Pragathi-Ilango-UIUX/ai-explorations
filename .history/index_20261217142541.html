@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pragathi — AI Explorations</title>
+
+  <style>
+    :root{
+      --bg: #f7f6f4;
+      --paper: #ffffff;
+      --ink: #111111;
+      --muted: #5d5d5d;
+      --rule: #d8d8d8;
+      --cardRule: #e6e6e6;
+      --max: 980px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ margin:0; padding:0; }
+    body{
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+                   "Liberation Mono", "Courier New", monospace;
+      line-height: 1.55;
+    }
+
+    /* Page frame */
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 18px 60px;
+    }
+
+    /* Top nav */
+    header{
+      display:flex;
+      justify-content:flex-end;
+      padding: 8px 0 18px;
+    }
+    nav a{
+      color: var(--ink);
+      text-decoration:none;
+      font-size: 13px;
+      margin-left: 18px;
+    }
+    nav a:hover{ text-decoration: underline; }
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding: 8px 0 10px;
+    }
+    .hero h1{
+      font-size: 46px;
+      letter-spacing: -0.02em;
+      margin: 0;
+      font-weight: 500;
+    }
+    .hero p{
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+      font-size: 14px;
+    }
+    .hero .boldline{
+      margin-top: 10px;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    hr{
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 20px 0;
+    }
+
+    /* Section title */
+    .section-title{
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+
+    /* Cards grid (2 per row) */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card{
+      background: var(--paper);
+      border: 1px solid var(--cardRule);
+      padding: 14px;
+      text-decoration:none;
+      color: inherit;
+      display:block;
+    }
+
+    .thumb-img{
+      width: 100%;
+      height: 200px;      /* match your old .thumb height */
+      object-fit: cover;  /* crops nicely */
+      display: block;
+      border: 1px solid var(--cardRule);
+      background: #f0f0f0;
+      margin-bottom: 12px;
+    }
+    
+    .meta h3{
+      margin: 0 0 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .meta p{
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card:hover{
+      border-color: #cfcfcf;
+    }
+    
+    .tools{
+      font-size:12px;
+      color:#777;
+      border-top:1px solid #eee;
+      padding-top:14px;
+    }
+    
+    /* Footer */
+    footer{
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px){
+      .hero h1{ font-size: 38px; }
+      .grid{ grid-template-columns: 1fr; }
+      header{ justify-content:flex-start; }
+      nav a{ margin-left: 0; margin-right: 16px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <!-- Top nav -->
+    <header>
+      <nav>
+        <a href="index.html">Home</a>
+        <!-- Replace with your real portfolio link -->
+        <a href="https://pragathiilango.wixstudio.com/portfolio" target="_blank" rel="noreferrer">Design Portfolio</a>
+        <!-- Replace with your resume PDF link OR Google Drive link -->
+        <a href="PASTE_RESUME_LINK_HERE" target="_blank" rel="noreferrer">Resume</a>
+      </nav>
+    </header>
+
+    <!-- Intro -->
+<section class="hero">
+  <h1>Hi,</h1>
+  <p>
+    I'm Pragathi Ilango, a UI/UX designer and web developer. This is my AI explorations space — a place where I document projects I build while experimenting with prompting, new tools, and interaction ideas.
+  </p>
+  <p>
+    I add everything here, no matter how small, strange, or unfinished. Some projects start as quick prompting experiments, some explore interaction concepts, and others are ideas that once drove me slightly insane.
+  </p>
+  <div class="boldline">
+    Each project is a learning snapshot — what I tried, what broke, what I learned, and what I improved.
+  </div>
+</section>
+
+    <hr />
+
+    <!-- AI Works -->
+    <section>
+      <h2 class="section-title">AI Works</h2>
+
+      <div class="grid">
+        <!-- Project 1 -->
+        <a class="card" href="photo-wall.html" target="_blank" rel="noreferrer">
+          <img class="thumb-img" src="assets/photo_wall.png" alt="Photo Wall screenshot">
+          <div class="meta">
+            <h3>Photo Wall</h3>
+          
+            <p>
+              Photo Wall is a small interactive web experiment where users can upload images and arrange them on a dynamic, polaroid-style board.
+            </p>
+          
+            <div class="tools">
+              Built using: Base44 · ChatGPT
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a class="card" href="https://pride-tool-63655556.figma.site" target="_blank" rel="noreferrer">
+          <img class="thumb-img" src="assets/shared_table.png" alt="Shared Table screenshot">
+          <div class="meta">
+            <h3>Shared Table (Contra x Figma Makeathon)</h3>
+          
+            <p>
+              A minimalist digital recipe archive inspired by handwritten recipe cards. Recipes can be saved, organized into simple tabs, and downloaded as keepsake-style cards.
+            </p>
+          
+            <div class="tools">
+              Built using: Figma Make · ChatGPT
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <a class="card" href="https://bun-box-burrow--pragathiilango1.replit.app/" target="_blank" rel="noreferrer">
+          <img class="thumb-img" src="assets/pet_store.png" alt="Pet Store screenshot">
+          <div class="meta">
+            <h3>Pet Store Template (BunBox Burrow)</h3>
+          
+            <p>
+              A playful boutique-style pet store template designed with warm visuals and friendly layouts. 
+          
+            <div class="tools">
+              Built using: Replit
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a class="card" href="PASTE_PROJECT_LINK_4" target="_blank" rel="noreferrer">
+            <img class="thumb-img" src="assets/dinner_mate.png" alt="DinnerMate screenshot">
+          <div class="meta">
+            <h3>DinnerMate AI (Gemini 3 Hackathon)</h3>
+          
+            <p>
+             Your kitchen companion that adapts recipes based on your time, skill level, and confidence, turning them into clear step-by-step cooking plans so you can enjoy your favorite dishes.
+            </p>
+          
+            <div class="tools">
+                Built using: Gemini
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 5 -->
+        <a class="card" href="PASTE_PROJECT_LINK_5" target="_blank" rel="noreferrer">
+          <img class="thumb-img" src="assets/figma_portfolio.png" alt="Portfolios screenshot">
+          <div class="meta">
+            <h3>Figma Portfolios</h3>
+          
+            <p>
+              An exploration of portfolio design using Figma Make, experimenting with prompts to generate a range of layouts from creative concepts to clean, minimal interfaces.
+            </p>
+          
+            <div class="tools">
+              Built using: Figma Make · ChatGPT
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 6 -->
+        <a class="card" href="PASTE_PROJECT_LINK_6" target="_blank" rel="noreferrer">
+         <img class="thumb-img" src="assets/mood_lot.png" alt="Mood Lot screenshot">
+          <div class="meta">
+            <h3>The Mood Lot</h3>
+          
+            <p>
+              A kawaii-style sticker generator that creates fun faces to capture your daily mood.
+            </p>
+          
+            <div class="tools">
+              Built using: Figma Make · ChatGPT
+            </div>
+          
+          </div>
+        </a>
+
+        <!-- Project 7 -->
+        <a class="card" href="PASTE_PROJECT_LINK_6" target="_blank" rel="noreferrer">
+         <img class="thumb-img" src="assets/pattern_generator.png" alt="Kaleidoscope screenshot">
+          <div class="meta">
+            <h3>Kaleidoscope Pattern Generator</h3>
+          
+            <p>
+              An interactive kaleidoscope that generates dynamic geometric patterns based on user-selected styles and colors.
+            </p>
+          
+            <div class="tools">
+              Built using: Figma Make · ChatGPT
+            </div>
+          
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Footer -->
+    <footer>
+      <div>© <span id="year"></span> Pragathi Ilango</div>
+      <div>Built on GitHub Pages</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
