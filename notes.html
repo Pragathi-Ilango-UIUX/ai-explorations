@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notes — Pragathi Ilango</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f2f3f5;
+        --ink: #1c1e26;
+        --charcoal: #26272b;
+        --muted: #4a4e5c;
+        --machine: #7a8194;
+        --rule: #d5d8df;
+        --sans: "Schibsted Grotesk", system-ui, sans-serif;
+        --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 17px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 28px 24px 64px; }
+      .back { font-size: 15px; text-decoration: none; }
+      .back:hover { text-decoration: underline; text-underline-offset: 4px; }
+      h1 { font-size: 40px; font-weight: 500; letter-spacing: -0.02em; margin: 48px 0 8px; }
+      section { border-top: 1px solid var(--rule); padding: 40px 0; scroll-margin-top: 16px; }
+      section:target h2 { text-decoration: underline; text-underline-offset: 6px; }
+      h2 { font-size: 24px; font-weight: 500; margin: 0 0 16px; }
+      .ledger { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+      h3 { margin: 0 0 10px; font-size: 14px; font-weight: 500; }
+      ul { margin: 0; padding: 0; list-style: none; }
+      li { margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+      .col-ai h3, .col-ai li { font-family: var(--mono); font-weight: 400; color: var(--machine); }
+      .col-ai li { font-size: 13.5px; }
+      .col-me { border-left: 2px solid var(--charcoal); padding-left: 18px; }
+      @media (max-width: 560px) { .ledger { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <a class="back" href="index.html#work">← Back to work</a>
+      <h1>Notes</h1>
+      <p style="color: var(--muted); margin: 0">Drafts. Each project will get fuller notes over time.</p>
+
+      <!-- DRAFT: rewrite these lists in your own words. -->
+      <section id="shared-table">
+        <h2>Shared Table</h2>
+        <div class="ledger">
+          <div class="col-ai">
+            <h3>The AI did</h3>
+            <ul>
+              <li>Generated the first layout and tab structure from my prompts</li>
+              <li>Built the save and download functionality</li>
+              <li>Suggested an initial card style</li>
+            </ul>
+          </div>
+          <div class="col-me">
+            <h3>I did</h3>
+            <ul>
+              <li>Chose the handwritten recipe card idea and why it fits family recipes</li>
+              <li>[What you changed in the AI's layout, and why]</li>
+              <li>[A detail the AI got wrong that you fixed]</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="photo-wall">
+        <h2>Photo Wall</h2>
+        <div class="ledger">
+          <div class="col-ai">
+            <h3>The AI did</h3>
+            <ul>
+              <li>Scaffolded the upload flow and board in Base44</li>
+              <li>Wrote the first pass of drag-and-arrange</li>
+            </ul>
+          </div>
+          <div class="col-me">
+            <h3>I did</h3>
+            <ul>
+              <li>[How you wanted it to feel when you place a photo]</li>
+              <li>[What broke, and how you steered the AI to fix it]</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="kaleidoscope">
+        <h2>Kaleidoscope Pattern Generator</h2>
+        <div class="ledger">
+          <div class="col-ai">
+            <h3>The AI did</h3>
+            <ul>
+              <li>Generated the pattern math and rendering</li>
+              <li>Built the style and color controls</li>
+            </ul>
+          </div>
+          <div class="col-me">
+            <h3>I did</h3>
+            <ul>
+              <li>[Which controls you kept or cut, and why]</li>
+              <li>[How you chose the color palettes]</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
